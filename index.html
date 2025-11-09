@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calidad del Software - Aplicativo Educativo (Interactivo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Calidad del Software</h1>
+      <p class="subtitle">Aplicativo educativo interactivo: normas, modelos, estándares, programación, pruebas y métricas.</p>
+      <nav>
+        <button data-view="normas">Normas</button>
+        <button data-view="modelos">Modelos</button>
+        <button data-view="estandares">Estándares</button>
+        <button data-view="codigo">Código y Programación</button>
+        <button data-view="pruebas">Pruebas y Evaluación</button>
+        <button data-view="metrica">Métrica</button>
+        <button data-view="conclusiones">Conclusiones</button>
+        <button data-view="recomendaciones">Recomendaciones</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <aside class="side-index">
+      <h3>Índice</h3>
+      <ul>
+        <li><a href="#" data-target="normas" class="jump">Normas (ver detalles)</a></li>
+        <li><a href="#" data-target="modelos" class="jump">Modelos (ver detalles)</a></li>
+        <li><a href="#" data-target="estandares" class="jump">Estándares (ver detalles)</a></li>
+        <li><a href="#" data-target="codigo" class="jump">Código y Programación (ver ejemplos)</a></li>
+        <li><a href="#" data-target="pruebas" class="jump">Pruebas y Evaluación (técnicas)</a></li>
+        <li><a href="#" data-target="metrica" class="jump">Métrica (modelo cuantitativo)</a></li>
+        <li><a href="#" data-target="conclusiones" class="jump">Conclusiones</a></li>
+        <li><a href="#" data-target="recomendaciones" class="jump">Recomendaciones</a></li>
+      </ul>
+      <p class="help">Haz clic en cualquier elemento para ir a la sección y abrir detalles adicionales.</p>
+    </aside>
+
+    <section class="content">
+      <!-- Normas -->
+      <article class="view active" id="normas">
+        <h2>Normas</h2>
+        <p class="lead">Las normas proporcionan un marco formal para diseñar, construir y mantener software confiable. A continuación se exponen las más relevantes y su aplicación práctica en proyectos educativos.</p>
+
+        <div class="card">
+          <h3>ISO/IEC 25010 — Características de calidad</h3>
+          <p>Describe atributos de calidad del producto: <strong>funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad y portabilidad</strong>. En un proyecto educativo esto se traduce en: funcionalidades correctas para docentes y estudiantes, bajos tiempos de fallo, interfaz fácil de usar, respuesta rápida y código que pueda evolucionar.</p>
+          <button class="more" data-detail="iso25010">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>ISO/IEC 12207 — Procesos de ciclo de vida</h3>
+          <p>Define procesos desde la concepción hasta la retirada del software. Importante para planear actividades de análisis, diseño, implementación, pruebas y mantenimiento en proyectos institucionales.</p>
+          <button class="more" data-detail="iso12207">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>IEEE 730 y ISO 9001</h3>
+          <p>IEEE 730 guía la elaboración del plan de aseguramiento de calidad; ISO 9001 brinda principios de gestión que aplican a las áreas de desarrollo y soporte en la universidad.</p>
+          <button class="more" data-detail="ieee730">Ver más</button>
+        </div>
+      </article>
+
+      <!-- Modelos -->
+      <article class="view" id="modelos">
+        <h2>Modelos</h2>
+        <p class="lead">Los modelos permiten medir y gobernar la mejora de los procesos y la calidad del software dentro de la institución.</p>
+
+        <div class="card">
+          <h3>CMMI</h3>
+          <p>CMMI organiza la madurez en cinco niveles. En instituciones educativas ayuda a estandarizar prácticas, desde procesos ad-hoc hasta optimizados y medibles.</p>
+          <button class="more" data-detail="cmmi">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>SQuaRE / ISO 25000</h3>
+          <p>Conjunto de normas orientadas a la evaluación del producto software y la definición de métricas.</p>
+          <button class="more" data-detail="square">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>SPICE (ISO/IEC 15504)</h3>
+          <p>Proporciona un marco para evaluar la capacidad de los procesos; útil para auditorías internas de calidad en proyectos académicos.</p>
+          <button class="more" data-detail="spice">Ver más</button>
+        </div>
+      </article>
+
+      <!-- Estándares -->
+      <article class="view" id="estandares">
+        <h2>Estándares y Buenas Prácticas</h2>
+        <p class="lead">Aplicar estándares en programación reduce errores y deuda técnica; mejora la colaboración entre estudiantes y docentes.</p>
+
+        <div class="card">
+          <h3>Clean Code</h3>
+          <p>Principios para escribir código legible: nombres claros, funciones pequeñas, evitar duplicación y comentar lo necesario. Se darán ejemplos interactivos en la sección de código.</p>
+          <button class="more" data-detail="cleancode">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>SOLID</h3>
+          <p>Conjunto de principios orientados a objetos que facilitan la extensibilidad y mantenibilidad del software.</p>
+          <button class="more" data-detail="solid">Ver más</button>
+        </div>
+
+        <div class="card">
+          <h3>Análisis estático</h3>
+          <p>Herramientas como SonarQube, PMD y ESLint permiten detectar problemas de estilo, vulnerabilidades y métricas técnicas sin ejecutar el código.</p>
+          <button class="more" data-detail="static">Ver más</button>
+        </div>
+      </article>
+
+      <!-- Código -->
+      <article class="view" id="codigo">
+        <h2>Código y Programación</h2>
+        <p class="lead">Ejemplos prácticos y comparaciones para entender cómo mejorar la calidad del código.</p>
+
+        <div class="card">
+          <h3>Ejemplo: Antes y después (refactorización)</h3>
+          <p><strong>Antes:</strong> función larga con responsabilidades múltiples.</p>
+          <pre><code>// Antes (pseudocódigo)
+function procesarUsuario(data) {
+  validar(data);
+  guardarDB(data);
+  enviarNotificacion(data);
+  generarReporte(data);
+}
+</code></pre>
+          <p><strong>Después:</strong> separar responsabilidades en funciones pequeñas.</p>
+          <pre><code>// Después (pseudocódigo)
+function procesarUsuario(data) {
+  if (!validar(data)) return;
+  persistirUsuario(data);
+  notificarUsuario(data);
+  generarReporte(data);
+}
+</code></pre>
+          <button class="more" data-detail="refactor">Ver por qué mejora</button>
+        </div>
+
+        <div class="card">
+          <h3>Buenas prácticas para estudiantes</h3>
+          <ul>
+            <li>Escribir pruebas unitarias desde el inicio.</li>
+            <li>Commit frecuentes y mensajes claros.</li>
+            <li>Revisiones de código por pares.</li>
+            <li>Documentar decisiones de diseño.</li>
+          </ul>
+          <button class="more" data-detail="practicas">Ver ejemplos</button>
+        </div>
+      </article>
+
+      <!-- Pruebas -->
+      <article class="view" id="pruebas">
+        <h2>Pruebas y Evaluación</h2>
+        <p class="lead">Descripción de técnicas de pruebas y su propósito formativo y profesional.</p>
+
+        <div class="card">
+          <h3>Pruebas Unitarias</h3>
+          <p>Prueban unidades pequeñas de código; permiten detectar fallos temprano. Herramientas: JUnit (Java), pytest (Python), Jest (JavaScript).</p>
+          <button class="more" data-detail="unitarias">Ver ejemplo</button>
+        </div>
+
+        <div class="card">
+          <h3>Pruebas de Integración y Sistema</h3>
+          <p>Validan la interacción entre componentes y el sistema completo; incluyen pruebas E2E con Selenium o Cypress.</p>
+          <button class="more" data-detail="integracion">Ver técnicas</button>
+        </div>
+
+        <div class="card">
+          <h3>Pruebas No Funcionales</h3>
+          <p>Rendimiento (JMeter), seguridad (escaneo de dependencias, pruebas OWASP) y usabilidad (evaluaciones con usuarios).</p>
+          <button class="more" data-detail="nofuncional">Ver más</button>
+        </div>
+      </article>
+
+      <!-- Métrica -->
+      <article class="view" id="metrica">
+        <h2>Métrica (Modelo Cuantitativo)</h2>
+        <p class="lead">Modelo que normaliza métricas técnicas y produce una calificación final entre 0 y 5.</p>
+
+        <div class="metric-grid">
+          <div class="metric-item">
+            <label>Densidad de defectos (def/KLOC)</label>
+            <input id="dd" type="number" step="0.01" value="0">
+            <p class="explain">Interpretación: menor es mejor. Objetivo típico: &lt;1 defect/KLOC.</p>
+          </div>
+          <div class="metric-item">
+            <label>Complejidad ciclomatica promedio</label>
+            <input id="cc" type="number" step="0.1" value="10">
+            <p class="explain">Interpretación: valores bajos facilitan pruebas y mantenibilidad. Objetivo: &lt;10 por función.</p>
+          </div>
+          <div class="metric-item">
+            <label>Cobertura de pruebas (%)</label>
+            <input id="cp" type="number" step="0.1" value="85">
+            <p class="explain">Interpretación: mayor cobertura indica mayor verificación del código. Objetivo recomendado: &gt;80%.</p>
+          </div>
+          <div class="metric-item">
+            <label>Índice de mantenibilidad (0–100)</label>
+            <input id="im" type="number" step="0.1" value="80">
+            <p class="explain">Interpretación: mide facilidad de mantenimiento (herramientas como SonarQube entregan este índice).</p>
+          </div>
+          <div class="metric-item">
+            <label>Disponibilidad (Uptime %)</label>
+            <input id="up" type="number" step="0.1" value="99.5">
+            <p class="explain">Interpretación: porcentaje de tiempo en que el servicio está disponible.</p>
+          </div>
+          <div class="metric-item">
+            <label>Vulnerabilidades críticas</label>
+            <input id="crit" type="number" step="1" value="0">
+            <p class="explain">Interpretación: contar vulnerabilidades críticas detectadas; deben ser 0 en lo posible.</p>
+          </div>
+        </div>
+
+        <div class="metric-actions">
+          <button id="calc" class="btn-primary">Calcular</button>
+          <button id="reset" class="btn-secondary">Restablecer</button>
+        </div>
+
+        <div class="result-panel">
+          <div>
+            <strong>Puntaje Global (0–100):</strong> <span id="g100">—</span>
+          </div>
+          <div>
+            <strong>Calificación (0–5):</strong> <span id="g5">—</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+          </div>
+          <div id="detail-scores" class="detail-scores"></div>
+        </div>
+      </article>
+
+      <!-- CONCLUSIONES -->
+      <article class="view" id="conclusiones">
+        <h2>Conclusiones</h2>
+        <p>La calidad del software en entornos educativos asegura que las herramientas de enseñanza sean confiables, seguras y sostenibles. Integrar normas, modelos y buenas prácticas produce beneficios técnicos y formativos, preparando a los estudiantes para prácticas profesionales de calidad.</p>
+      </article>
+
+      <!-- RECOMENDACIONES -->
+      <article class="view" id="recomendaciones">
+        <h2>Recomendaciones</h2>
+        <ol>
+          <li>Definir un plan de calidad desde el inicio del proyecto.</li>
+          <li>Integrar análisis estático y pruebas automatizadas en pipelines CI/CD.</li>
+          <li>Fomentar revisiones de código y métricas periódicas.</li>
+          <li>Formación continua del equipo en normas y buenas prácticas.</li>
+          <li>Documentar decisiones y mantener evidencia de pruebas y evaluaciones.</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <!-- MODAL detalle -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-modal" class="modal-close">×</button>
+      <div id="modal-body"></div>
+      <div class="modal-footer"><button id="modal-back" class="btn-secondary">Regresar</button></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 — Daniel Jesús Pertuz Meza | Calidad del Software (54430) | Corporación Unificada Nacional de Educación Superior — CUN</p>
+    </div>
+  </footer>
+
+  <script>
+    // Navigation
+    document.querySelectorAll("nav button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+        document.getElementById(btn.dataset.view).classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Side index jumps
+    document.querySelectorAll(".jump").forEach(a => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const target = a.dataset.target;
+        document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+        document.getElementById(target).classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Modal details content (interactive deeper explanations)
+    const details = {
+      iso25010: `<h3>ISO/IEC 25010 — Detalle</h3>
+<p>Funcionalidad: el software debe proveer funciones correctas. Fiabilidad: realizar operaciones sin fallos. Usabilidad: interfaz adecuada para estudiantes y profesores. Eficiencia: uso razonable de recursos. Mantenibilidad: facilidad para corregir y mejorar. Portabilidad: capacidad de funcionar en distintos entornos.</p>`,
+      iso12207: `<h3>ISO/IEC 12207 — Detalle</h3><p>Procesos principales: adquisición, suministro, desarrollo, operación y mantenimiento. También define procesos de soporte como garantía de calidad, verificación, validación y gestión de configuración.</p>`,
+      ieee730: `<h3>IEEE 730 — Detalle</h3><p>Contenido típico de un Plan SQA: objetivos de calidad, actividades de verificación, métricas, roles y responsabilidades, y reportes de seguimiento.</p>`,
+      cmmi: `<h3>CMMI — Detalle</h3><p>Niveles: 1 Inicial, 2 Gestionado, 3 Definido, 4 Cuantitativamente Gestionado, 5 Optimizado. Cada nivel contiene áreas de proceso que deben implementarse para subir en la madurez.</p>`,
+      square: `<h3>SQuaRE / ISO 25000 — Detalle</h3><p>Incluye guías para medir calidad del producto a través de métricas definidas y métodos de evaluación del cumplimiento de requisitos.</p>`,
+      spice: `<h3>SPICE — Detalle</h3><p>Modelo de evaluación basado en niveles de capacidad para cada proceso; usado para auditorías y mejora de procesos.</p>`,
+      cleancode: `<h3>Clean Code — Detalle</h3><p>Prácticas: funciones pequeñas, evitar efectos secundarios ocultos, nombres descriptivos, eliminación de código muerto y pruebas que acompañan las refactorizaciones.</p>`,
+      solid: `<h3>SOLID — Detalle</h3><p>S: Single Responsibility; O: Open/Closed; L: Liskov Substitution; I: Interface Segregation; D: Dependency Inversion. Aplicarlos reduce acoplamiento y facilita el cambio.</p>`,
+      static: `<h3>Análisis Estático — Detalle</h3><p>Detecta problemas de estilo, bugs y vulnerabilidades. Integrable en CI para bloquear builds con deuda técnica alta.</p>`,
+      refactor: `<h3>Refactorización — Por qué mejora</h3><p>Separar responsabilidades mejora testabilidad, reduce errores y facilita la lectura. Refactorizar regularmente evita la acumulación de deuda técnica.</p>`,
+      practicas: `<h3>Buenas prácticas para estudiantes — Ejemplos</h3><p>Escribir tests, PR pequeños, usar linters, documentar decisiones de diseño y realizar pair programming cuando sea posible.</p>`,
+      unitaria: `<h3>Pruebas Unitarias — Ejemplo</h3><p>Una prueba en JUnit valida que una función retorne el valor esperado para entradas conocidas; devuelve feedback rápido a los desarrolladores.</p>`,
+      integracion: `<h3>Pruebas de Integración — Técnicas</h3><p>Usar entornos de staging, mockear dependencias externas y ejecutar suites E2E para validar flujos completos.</p>`,
+      nofuncional: `<h3>Pruebas No Funcionales — Detalle</h3><p>Pruebas de rendimiento (medir latencia y throughput), seguridad (escaneo de dependencias, pruebas OWASP) y usabilidad (tests con usuarios reales).</p>`
+    };
+
+    document.querySelectorAll(".more").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.detail;
+        document.getElementById("modal-body").innerHTML = details[key] || "<p>Detalle no disponible.</p>";
+        document.getElementById("modal").classList.add("open");
+        document.getElementById("modal").setAttribute("aria-hidden", "false");
+      });
+    });
+
+    document.getElementById("close-modal").addEventListener("click", closeModal);
+    document.getElementById("modal-back").addEventListener("click", closeModal);
+    document.getElementById("modal").addEventListener("click", (e)=>{ if(e.target.id==="modal") closeModal(); });
+
+    function closeModal(){
+      document.getElementById("modal").classList.remove("open");
+      document.getElementById("modal").setAttribute("aria-hidden", "true");
+      document.getElementById("modal-body").innerHTML = "";
+    }
+
+    // Metric calculation functions
+    function normalizeDD(dd){
+      const target = 1.0;
+      return Math.max(0,100*(1 - (dd/target)));
+    }
+    function normalizeCC(cc){
+      if(cc <= 10) return 100;
+      if(cc >= 30) return 0;
+      return 100 * (1 - (cc - 10)/20);
+    }
+    function normalizeCP(cp){
+      if(cp >= 90) return 100;
+      if(cp <= 50) return 0;
+      return (cp - 50)/40*100;
+    }
+    function normalizeIM(im){ return Math.max(0, Math.min(100, im)); }
+    function normalizeUP(up){ return Math.max(0, Math.min(100, up)); }
+    function normalizeSV(crit){ return Math.max(0, 100 - crit*20); }
+
+    document.getElementById("calc").addEventListener("click", ()=> {
+      const ddVal = parseFloat(document.getElementById("dd").value) || 0;
+      const ccVal = parseFloat(document.getElementById("cc").value) || 0;
+      const cpVal = parseFloat(document.getElementById("cp").value) || 0;
+      const imVal = parseFloat(document.getElementById("im").value) || 0;
+      const upVal = parseFloat(document.getElementById("up").value) || 0;
+      const critVal = parseInt(document.getElementById("crit").value) || 0;
+
+      const sDD = normalizeDD(ddVal);
+      const sCC = normalizeCC(ccVal);
+      const sCP = normalizeCP(cpVal);
+      const sIM = normalizeIM(imVal);
+      const sUP = normalizeUP(upVal);
+      const sSV = normalizeSV(critVal);
+
+      const weights = {dd:20, cc:15, cp:20, im:15, up:15, sv:15};
+      const global100 = (sDD*weights.dd + sCC*weights.cc + sCP*weights.cp + sIM*weights.im + sUP*weights.up + sSV*weights.sv)/100;
+      const global5 = Math.round((global100/100*5)*100)/100;
+
+      document.getElementById("g100").textContent = global100.toFixed(2);
+      document.getElementById("g5").textContent = global5.toFixed(2);
+      document.getElementById("progress").style.width = (global5/5*100) + "%";
+
+      // show detail scores
+      document.getElementById("detail-scores").innerHTML = `
+        <h4>Desglose (0-100)</h4>
+        <ul>
+          <li>Densidad defectos: ${sDD.toFixed(2)}</li>
+          <li>Complejidad ciclomatica: ${sCC.toFixed(2)}</li>
+          <li>Cobertura pruebas: ${sCP.toFixed(2)}</li>
+          <li>Índice mantenibilidad: ${sIM.toFixed(2)}</li>
+          <li>Disponibilidad (uptime): ${sUP.toFixed(2)}</li>
+          <li>Seguridad (vuln. críticas): ${sSV.toFixed(2)}</li>
+        </ul>
+      `;
+    });
+
+    document.getElementById("reset").addEventListener("click", ()=>{
+      document.getElementById("dd").value = 0;
+      document.getElementById("cc").value = 10;
+      document.getElementById("cp").value = 85;
+      document.getElementById("im").value = 80;
+      document.getElementById("up").value = 99.5;
+      document.getElementById("crit").value = 0;
+      document.getElementById("g100").textContent = "—";
+      document.getElementById("g5").textContent = "—";
+      document.getElementById("progress").style.width = "0%";
+      document.getElementById("detail-scores").innerHTML = "";
+    });
+  </script>
+</body>
+</html>
